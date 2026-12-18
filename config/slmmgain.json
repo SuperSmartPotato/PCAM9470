@@ -1,0 +1,12 @@
+{
+  "method": "SLMM_gain",
+  "protocol": "reference-calibrated physical mixing baseline",
+  "reference_use": "one measured mixture reference per pair",
+  "source_code_included": false,
+  "result_provenance": "manuscript-final table",
+  "accuracy_percent": 90.94,
+  "precision_percent": 91.7,
+  "recall_percent": 90.94,
+  "f1_percent": 91.01,
+  "kappa_percent": 89.94
+}

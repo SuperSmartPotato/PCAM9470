@@ -1,0 +1,114 @@
+{
+  "scope": "baseline experiment design, configurations, and manuscript-final aggregate results",
+  "common_evaluation_design": {
+    "pure_component_spectra_available": 2224,
+    "pure_component_spectra_selected": 2000,
+    "pure_selection_per_component": 400,
+    "pure_selection_seed": 42,
+    "generated_spectra_per_pair": 1200,
+    "generated_spectra_total": 12000,
+    "generation_seed": 100,
+    "real_mixture_spectra_total": 4504,
+    "reference_spectra": 10,
+    "held_out_test_spectra": 4494,
+    "pair_classes": [
+      "AB",
+      "AC",
+      "AD",
+      "AE",
+      "BC",
+      "BD",
+      "BE",
+      "CD",
+      "CE",
+      "DE"
+    ],
+    "classifier_features": "Savitzky-Golay 9 and 3, nonnegative clipping, L2 normalization, smoothed first difference, 3000-feature concatenation",
+    "classifier_scaling": "StandardScaler fit on generated spectra",
+    "classifier_reduction": "PCA with 160 components fit on generated spectra",
+    "classifier": "LinearSVC with C 0.5, max_iter 8000, dual false, tolerance 0.01, random state 100"
+  },
+  "methods": {
+    "PCAM": {
+      "protocol": "one measured mixture reference per pair",
+      "reference_use": "generator calibration and classifier training with each reference repeated 200 times",
+      "source_code_included": true,
+      "archived_predictions_included": true,
+      "manuscript_final_metrics": {
+        "accuracy_percent": 94.7,
+        "precision_percent": 94.83,
+        "recall_percent": 94.68,
+        "f1_percent": 94.65,
+        "kappa_percent": 94.12
+      }
+    },
+    "SLMM_gain": {
+      "protocol": "reference-calibrated physical mixing baseline",
+      "reference_use": "one measured mixture reference per pair",
+      "source_code_included": false,
+      "archived_predictions_included": false,
+      "manuscript_final_metrics": {
+        "accuracy_percent": 90.94,
+        "precision_percent": 91.7,
+        "recall_percent": 90.94,
+        "f1_percent": 91.01,
+        "kappa_percent": 89.94
+      }
+    },
+    "SLMM": {
+      "protocol": "physical mixing baseline without measured mixture calibration",
+      "reference_use": "none for generator calibration",
+      "source_code_included": false,
+      "archived_predictions_included": false,
+      "manuscript_final_metrics": {
+        "accuracy_percent": 74.72,
+        "precision_percent": 81.46,
+        "recall_percent": 74.69,
+        "f1_percent": 73.97,
+        "kappa_percent": 71.91
+      }
+    },
+    "SSNet": {
+      "protocol": "SSNet-derived spectral augmentation baseline",
+      "reference_use": "no measured mixture calibration",
+      "source_code_included": false,
+      "archived_predictions_included": false,
+      "manuscript_final_metrics": {
+        "accuracy_percent": 70.05,
+        "precision_percent": 76.84,
+        "recall_percent": 70.02,
+        "f1_percent": 69.48,
+        "kappa_percent": 66.72
+      }
+    },
+    "RamanSPy": {
+      "protocol": "RamanSPy-derived mixture simulation baseline",
+      "reference_use": "no measured mixture calibration",
+      "source_code_included": false,
+      "archived_predictions_included": false,
+      "manuscript_final_metrics": {
+        "accuracy_percent": 53.65,
+        "precision_percent": 53.41,
+        "recall_percent": 53.53,
+        "f1_percent": 45.43,
+        "kappa_percent": 48.48
+      }
+    },
+    "RaMix": {
+      "protocol": "RaMix-derived spectral simulation baseline",
+      "reference_use": "no measured mixture calibration",
+      "source_code_included": false,
+      "archived_predictions_included": false,
+      "manuscript_final_metrics": {
+        "accuracy_percent": 10.24,
+        "precision_percent": 3.41,
+        "recall_percent": 10.19,
+        "f1_percent": 4.88,
+        "kappa_percent": 0.2
+      }
+    }
+  },
+  "baseline_source_code_included": false,
+  "result_provenance": "manuscript-final table",
+  "note": "Per-spectrum baseline prediction records are not included when the located archive did not match the manuscript-final aggregate values."
+}

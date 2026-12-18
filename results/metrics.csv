@@ -1,0 +1,7 @@
+method,accuracy_percent,precision_percent,recall_percent,f1_percent,kappa_percent
+PCAM,94.7,94.83,94.68,94.65,94.12
+SLMM_gain,90.94,91.7,90.94,91.01,89.94
+SLMM,74.72,81.46,74.69,73.97,71.91
+SSNet,70.05,76.84,70.02,69.48,66.72
+RamanSPy,53.65,53.41,53.53,45.43,48.48
+RaMix,10.24,3.41,10.19,4.88,0.2

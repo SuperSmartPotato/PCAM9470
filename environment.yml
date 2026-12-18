@@ -1,0 +1,13 @@
+name: pcam9470
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.12.16
+  - numpy=2.5.5
+  - scipy=1.18.1
+  - pandas=3.1.2
+  - scikit-learn=1.9.1
+  - pytorch=2.15.0
+  - joblib=1.6.0
+  - pybaselines=1.2.1

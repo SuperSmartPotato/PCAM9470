@@ -1,0 +1,12 @@
+{
+  "method": "SLMM",
+  "protocol": "physical mixing baseline without measured mixture calibration",
+  "reference_use": "none for generator calibration",
+  "source_code_included": false,
+  "result_provenance": "manuscript-final table",
+  "accuracy_percent": 74.72,
+  "precision_percent": 81.46,
+  "recall_percent": 74.69,
+  "f1_percent": 73.97,
+  "kappa_percent": 71.91
+}

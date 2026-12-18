@@ -1,0 +1,29 @@
+{
+  "model_input": {
+    "wavenumber_min_cm_1": 400.0,
+    "wavenumber_max_cm_1": 1800.0,
+    "interpolation_points": 1500,
+    "initial_normalization": "L2",
+    "classifier_savgol_window": 9,
+    "classifier_savgol_polyorder": 3,
+    "nonnegative_clip": true,
+    "classifier_renormalization": "L2",
+    "first_difference": true,
+    "difference_smoothing_window": 9,
+    "concatenated_feature_length": 3000,
+    "standard_scaler": true,
+    "pca_components": 160
+  },
+  "baseline_corrected_display_data": {
+    "initial_savgol_window": 11,
+    "initial_savgol_polyorder": 3,
+    "arpls_lambda": 1000000.0,
+    "asls_lambda": 5000000.0,
+    "asls_p": 0.001,
+    "final_savgol_window": 9,
+    "final_savgol_polyorder": 3,
+    "nonnegative_clip": true,
+    "normalization": "L2",
+    "used_for_reported_94.70_classifier": false
+  }
+}

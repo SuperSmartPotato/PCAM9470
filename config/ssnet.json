@@ -1,0 +1,12 @@
+{
+  "method": "SSNet",
+  "protocol": "SSNet-derived spectral augmentation baseline",
+  "reference_use": "no measured mixture calibration",
+  "source_code_included": false,
+  "result_provenance": "manuscript-final table",
+  "accuracy_percent": 70.05,
+  "precision_percent": 76.84,
+  "recall_percent": 70.02,
+  "f1_percent": 69.48,
+  "kappa_percent": 66.72
+}

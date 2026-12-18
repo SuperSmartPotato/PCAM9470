@@ -1,0 +1,12 @@
+{
+  "method": "RaMix",
+  "protocol": "RaMix-derived spectral simulation baseline",
+  "reference_use": "no measured mixture calibration",
+  "source_code_included": false,
+  "result_provenance": "manuscript-final table",
+  "accuracy_percent": 10.24,
+  "precision_percent": 3.41,
+  "recall_percent": 10.19,
+  "f1_percent": 4.88,
+  "kappa_percent": 0.2
+}

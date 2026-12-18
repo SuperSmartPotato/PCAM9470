@@ -1,0 +1,12 @@
+{
+  "method": "RamanSPy",
+  "protocol": "RamanSPy-derived mixture simulation baseline",
+  "reference_use": "no measured mixture calibration",
+  "source_code_included": false,
+  "result_provenance": "manuscript-final table",
+  "accuracy_percent": 53.65,
+  "precision_percent": 53.41,
+  "recall_percent": 53.53,
+  "f1_percent": 45.43,
+  "kappa_percent": 48.48
+}
